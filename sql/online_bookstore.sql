@@ -65,12 +65,14 @@ CREATE TABLE orders (
              );
              
 
+
 -- -----------------------------------------
 -- VERIFY TABLE STRUCTURE
 -- -----------------------------------------
 DESC books;
 DESC customers;
 DESC orders;
+
 
 
 -- ------------------------------------------------------------------------------------
@@ -100,11 +102,13 @@ CREATE INDEX idx_orders_book
 ON orders (book_id);
 
 
+
 -- -----------------------------------------
 -- Import Data into Books Table
 -- Import Data into Customers Table
 -- Import Data into Orders Table 
 -- -----------------------------------------
+
 
 
 -- -----------------------------------------
@@ -194,13 +198,16 @@ GROUP BY
     c.customer_id,
     c.customer_name,
     c.country;
-    
+
+
+
 -- -----------------------------------------
 -- VERIFY VIEWS
 -- -----------------------------------------
 
 SHOW FULL TABLES
 WHERE Table_type = 'VIEW'; 
+
 
 
 -- -----------------------------------------
@@ -216,7 +223,8 @@ LIMIT 10;
 SELECT * FROM vw_customer_purchase_summary
 LIMIT 10;
 
-   
+
+
 -- ----------------------------------------- 
 -- CREATE STORED PROCEDURES
 -- -----------------------------------------
@@ -280,13 +288,15 @@ END $$
 DELIMITER ;
 
 
+
 -- -----------------------------------------
 -- VERIFY STORED PROCEDURES
 -- -----------------------------------------
 
 SHOW PROCEDURE STATUS
 WHERE Db = 'online_bookstore';
- 
+
+
 
 -- ----------------------------------------- 
  -- VERIFY PROCEDURE OUTPUT
@@ -335,9 +345,11 @@ END $$
 DELIMITER ;
 
 
+
 -- -----------------------------------------
 -- VERIFY TRIGGER
 -- -----------------------------------------
+
 SHOW TRIGGERS;
 
 
@@ -348,6 +360,7 @@ SELECT book_id,
 FROM books
 WHERE book_id = 5;
 
+
 /* 
 Test the trigger by inserting a valid order
 INSERT INTO orders
@@ -355,6 +368,7 @@ INSERT INTO orders
 VALUES
 (501, 10, 5, 3, '2025-08-01');
 */
+
 
 /* Verify the updated stock
 SELECT book_id,
@@ -456,6 +470,7 @@ WHERE stock = (SELECT MIN(stock) FROM books )
 -- 13) Calculate the total revenue generated from all orders:
 SELECT SUM(total_amount) As revenue
 FROM orders;
+
 
 
 -- -----------------------------------------
