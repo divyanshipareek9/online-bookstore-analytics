@@ -293,9 +293,10 @@ The project includes SQL queries covering:
 
 ---
 
-# 🗃️ Project Structure
+## 📁 Project Structure
 
-`online-bookstore-analytics/
+```text
+online-bookstore-analytics/
 │
 ├── README.md
 │
