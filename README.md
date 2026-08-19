@@ -25,10 +25,11 @@ It includes:
 - Data integrity constraints
 - Indexing for query performance
 - SQL analytical queries
-- Reusable database views
+- Reusable SQL views
 - Stored procedures
 - Business-rule enforcement using triggers
 - Entity Relationship (ER) modeling
+- Power BI data modeling
 - Interactive Power BI dashboard
 - Business-focused KPIs and visual analysis
 
@@ -54,7 +55,7 @@ It includes:
 | **MySQL** | Relational database design, data management, and SQL analysis |
 | **MySQL Workbench** | SQL development, database modeling, and ER diagram creation |
 | **SQL** | Database creation, querying, analysis, views, procedures, and triggers |
-| **Power BI** | Interactive dashboards, KPIs, and business visualization |
+| **Power BI** | Interactive dashboards, data modeling, KPIs, and business visualization |
 | **CSV** | Source data import into database tables |
 | **Git & GitHub** | Version control and project portfolio |
 
@@ -84,7 +85,17 @@ The database contains three relational tables:
 The ER diagram represents the relational structure of the database and
 illustrates the relationships between `books`, `customers`, and `orders`.
 
+### ER Diagram
+
 ![Online Bookstore ER Diagram](er-diagram/online_bookstore_er_diagram.png)
+
+The ER diagram is also available as a PDF:
+
+```text
+er-diagram/
+├── online_bookstore_er_diagram.png
+└── online_bookstore_er_diagram.pdf
+```
 
 ---
 
@@ -141,6 +152,45 @@ customer distribution, and pricing.
 ### Dashboard Preview
 
 ![Customer, Catalog & Inventory Analysis](screenshots/customer-catalog-inventory.png)
+
+---
+
+# 🧱 Power BI Data Model
+
+The Power BI model uses:
+
+- `Books`
+- `Customers`
+- `Orders`
+- `DateTable`
+- `All Measures`
+
+The model follows a dimensional structure where the book, customer, and date
+tables provide descriptive information to the central `Orders` table.
+
+### Power BI Model
+
+![Power BI Data Model](screenshots/power-bi-data-model.png)
+
+---
+
+# 🔍 Data Modeling & Measures
+
+A dedicated **All Measures** table is used to organize reusable Power BI
+measures.
+
+Key measures include:
+
+- **Average Book Price**
+- **Average Order Value**
+- **Books Sold**
+- **Customer Count**
+- **Total Revenue**
+- **Total Orders**
+- **Total Stock**
+- **Total Books**
+
+A dedicated `DateTable` is used for time-based analysis and monthly trends.
 
 ---
 
@@ -293,7 +343,98 @@ The project includes SQL queries covering:
 
 ---
 
+<<<<<<< HEAD
 ## 📁 Project Structure
+=======
+# 🚀 How to Run the SQL Project
+
+### 1. Clone the repository
+
+```bash
+git clone <your-repository-url>
+cd online-bookstore-analytics
+```
+
+### 2. Open MySQL Workbench
+
+Connect to your MySQL server.
+
+### 3. Run the SQL script
+
+Open:
+
+```text
+sql/online_bookstore.sql
+```
+
+Execute the script to create the database, tables, indexes, views,
+stored procedures, and trigger.
+
+### 4. Import the dataset
+
+Import the corresponding CSV files into:
+
+- `books`
+- `customers`
+- `orders`
+
+### 5. Verify the data
+
+Use the included validation queries to check table structure and imported
+records.
+
+### 6. Explore the SQL analysis
+
+Run the analytical and advanced SQL queries included in the script.
+
+### 7. Open the Power BI dashboard
+
+Open:
+
+```text
+power-bi/online_bookstore_dashboard.pbix
+```
+
+to explore the interactive dashboard.
+
+---
+
+# 📌 Project Highlights
+
+### Database
+
+- Relational database design
+- Primary and foreign keys
+- Data integrity constraints
+- Index optimization
+- Views
+- Stored procedures
+- Trigger-based inventory validation
+
+### Analytics
+
+- Sales performance analysis
+- Revenue analysis
+- Customer analysis
+- Inventory analysis
+- Genre analysis
+- Pricing analysis
+
+### Business Intelligence
+
+- Executive KPIs
+- Interactive slicers
+- Monthly trend analysis
+- Top-selling book analysis
+- Geographic customer analysis
+- Inventory and catalog analysis
+- Power BI data modeling
+- Reusable DAX measures
+
+---
+
+# 📁 Project Structure
+>>>>>>> 739d163 (Enhance online bookstore project documentation)
 
 ```text
 online-bookstore-analytics/
@@ -322,4 +463,59 @@ online-bookstore-analytics/
     ├── books.csv
     ├── customers.csv
     └── orders.csv
+<<<<<<< HEAD
+
+=======
+```
+
+---
+
+# 🚀 Skills Demonstrated
+
+- SQL querying and analytical problem solving
+- Relational database design
+- MySQL database development
+- Data validation and quality checks
+- Primary and foreign key implementation
+- Index optimization
+- Views and stored procedures
+- Trigger-based business logic
+- Power BI data modeling
+- DAX measure development
+- Dashboard development
+- Data visualization
+- Business-oriented data analysis
+
+---
+
+# 📌 Project Deliverables
+
+| Deliverable | Location |
+|---|---|
+| **SQL Analysis** | `sql/online_bookstore.sql` |
+| **Power BI Dashboard** | `power-bi/online_bookstore_dashboard.pbix` |
+| **Dashboard Report** | `dashboard-report/online_bookstore_dashboard.pdf` |
+| **ER Diagram** | `er-diagram/` |
+| **Source Dataset** | `dataset/` |
+| **Dashboard Screenshots** | `screenshots/` |
+
+---
+
+# 👩‍💻 Author
+
+**Divyanshi Pareek**
+
+Computer Science Graduate | Aspiring Data Analyst
+
+### Skills Demonstrated
+
+**SQL • MySQL • Power BI • Data Analysis • Data Visualization • Database Design**
+
+---
+
+## ⭐ Project Summary
+
+This project demonstrates an end-to-end approach to transforming bookstore
+data into actionable business insights — from **relational database design
+and SQL analysis to interactive Power BI reporting**.
 
