@@ -295,8 +295,7 @@ The project includes SQL queries covering:
 
 # 🗃️ Project Structure
 
-```text
-online-bookstore-analytics/
+`online-bookstore-analytics/
 │
 ├── README.md
 │
@@ -310,12 +309,16 @@ online-bookstore-analytics/
 │   ├── online_bookstore_er_diagram.png
 │   └── online_bookstore_er_diagram.pdf
 │
+├── dashboard-report/
+│   └── online_bookstore_dashboard.pdf
+│
 ├── screenshots/
 │   ├── executive-sales-dashboard.png
 │   ├── customer-catalog-inventory.png
-│   └── data-model.png
+│   └── power-bi-data-model.png
 │
 └── dataset/
     ├── books.csv
     ├── customers.csv
     └── orders.csv
+
